@@ -1,4 +1,92 @@
 {
  "version": 1,
- "items": []
+ "items": [
+  {
+   "fp": "hogzt113bckm7",
+   "category": "nghe-thuat",
+   "topic": "nt-am-nhac-vn",
+   "grade": 0,
+   "level": 3,
+   "content": "Loại nhạc cụ ba dây, thùng đàn hình thang đáy hở, cần đàn rất dài, là nhạc khí giữ vai trò chủ đạo và chỉ được sử dụng trong nghệ thuật ca trù là đàn gì?",
+   "answer": "Đàn đáy",
+   "acceptedAnswers": [
+    "Đàn đáy",
+    "Vô đề cầm"
+   ],
+   "explanation": "Đàn đáy (còn gọi là Vô đề cầm) là nhạc cụ độc đáo chỉ có ở Việt Nam, gắn liền độc quyền với nghệ thuật ca trù để đệm cho đào nương.",
+   "trivia": "Cần đàn đáy rất dài (khoảng 1,2 m - 1,3 m) với các phím đàn gắn rất cao để tạo độ nhấn nhá đặc trưng.",
+   "createdAt": 1796461250695,
+   "status": "new"
+  },
+  {
+   "fp": "1ql9onilo93oy",
+   "category": "tin",
+   "topic": "tin-cong-cu",
+   "grade": 10,
+   "level": 4,
+   "content": "Trong bảng tính Microsoft Excel, hàm nào được sử dụng để tính tổng số ngày làm việc giữa hai mốc thời gian sau khi đã tự động loại trừ các ngày cuối tuần và các ngày nghỉ lễ tùy chọn?",
+   "answer": "NETWORKDAYS",
+   "acceptedAnswers": [
+    "NETWORKDAYS",
+    "NETWORKDAYS.INTL"
+   ],
+   "explanation": "Hàm NETWORKDAYS trả về số ngày làm việc trọn vẹn giữa ngày bắt đầu và ngày kết thúc, mặc định trừ thứ Bảy, Chủ nhật và danh sách ngày lễ cung cấp thêm.",
+   "trivia": "Hàm NETWORKDAYS.INTL ra đời từ Excel 2010 cho phép người dùng tùy biến ngày nghỉ cuối tuần khác với thứ Bảy và Chủ nhật.",
+   "createdAt": 1796461250695,
+   "status": "new"
+  },
+  {
+   "fp": "8vp1tc1btgvif",
+   "category": "sinh",
+   "topic": "sinh-vi-sinh",
+   "grade": 0,
+   "level": 4,
+   "content": "Loại xoắn khuẩn gram âm nào được hai nhà khoa học Barry Marshall và Robin Warren phát hiện là tác nhân chính gây bệnh viêm loét dạ dày - tá tràng ở người?",
+   "answer": "Helicobacter pylori",
+   "acceptedAnswers": [
+    "Helicobacter pylori",
+    "Vi khuẩn HP",
+    "H. pylori",
+    "HP"
+   ],
+   "explanation": "Helicobacter pylori (thường gọi tắt là HP) là vi khuẩn sống được trong môi trường axit đậm đặc của dạ dày nhờ tiết enzyme urease; phát hiện này mang lại giải Nobel Y học năm 2005.",
+   "trivia": "Để chứng minh vi khuẩn HP gây viêm loét dạ dày, bác sĩ Barry Marshall đã dũng cảm tự uống một đĩa cấy khuẩn này rồi tự điều trị thành công bằng kháng sinh.",
+   "createdAt": 1796461250695,
+   "status": "new"
+  },
+  {
+   "fp": "14qtcxi1ff6za0",
+   "category": "the-thao",
+   "topic": "tt-the-chat",
+   "grade": 0,
+   "level": 3,
+   "content": "Trong thi đấu bơi lội thể thao đỉnh cao, kiểu bơi duy nhất nào mà các vận động viên phải xuất phát từ dưới mặt nước thay vì đứng nhảy từ bục xuất phát?",
+   "answer": "Bơi ngửa",
+   "acceptedAnswers": [
+    "Bơi ngửa",
+    "Backstroke"
+   ],
+   "explanation": "Ở nội dung bơi ngửa (cũng như lượt bơi ngửa mở đầu của bơi tiếp sức hỗn hợp), vận động viên phải bám vào gióng xuất phát ở thành bể và bắt đầu từ dưới nước.",
+   "trivia": "Bơi ngửa được đưa vào thi đấu Olympic từ Thế vận hội Paris năm 1900.",
+   "createdAt": 1796461250695,
+   "status": "new"
+  },
+  {
+   "fp": "3qk7tl1onr415",
+   "category": "anh",
+   "topic": "anh-van-hoc",
+   "grade": 0,
+   "level": 5,
+   "content": "In William Shakespeare's tragedy 'Hamlet', who is the Lord Chamberlain of Claudius's court, who is also the father of Ophelia and Laertes?",
+   "answer": "Polonius",
+   "acceptedAnswers": [
+    "Polonius",
+    "Lord Polonius"
+   ],
+   "explanation": "Polonius is the chief counsellor of King Claudius and father of Ophelia and Laertes; he is famously killed by Hamlet while hiding behind a tapestry (arras).",
+   "trivia": "Polonius is the character who delivers the famous advice: 'This above all: to thine own self be true'.",
+   "createdAt": 1796461250695,
+   "status": "new"
+  }
+ ]
 }
