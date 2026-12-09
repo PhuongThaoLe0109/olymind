@@ -87,6 +87,237 @@
    "trivia": "Polonius is the character who delivers the famous advice: 'This above all: to thine own self be true'.",
    "createdAt": 1796461250695,
    "status": "new"
+  },
+  {
+   "fp": "x2g3f4mmv8y5",
+   "category": "chung",
+   "topic": "chung-tri-tue",
+   "grade": 0,
+   "level": 3,
+   "content": "Hiệu ứng tâm lý nào mô tả hiện tượng những người có năng lực chuyên môn hoặc nhận thức còn hạn chế lại có xu hướng tự đánh giá bản thân cao hơn rất nhiều so với thực tế?",
+   "answer": "Hiệu ứng Dunning-Kruger",
+   "acceptedAnswers": [
+    "Dunning-Kruger",
+    "Dunning Kruger"
+   ],
+   "explanation": "Hiệu ứng Dunning-Kruger là một dạng thiên kiến nhận thức, được hai nhà tâm lý học David Dunning và Justin Kruger công bố vào năm 1999.",
+   "trivia": "Trái ngược với người kém tự tin thái quá, người có trình độ cao đôi khi lại mắc hội chứng kẻ mạo danh (Impostor syndrome).",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "9y2le41rlk1ck",
+   "category": "van",
+   "topic": "van-tac-gia-tac-pham",
+   "grade": 0,
+   "level": 4,
+   "content": "Tiểu thuyết 'Tố Tâm' xuất bản năm 1925, tác phẩm được coi là tiểu thuyết tâm lý đầu tiên của văn học hiện đại Việt Nam, do nhà văn nào sáng tác?",
+   "answer": "Hoàng Ngọc Phách",
+   "acceptedAnswers": [
+    "Song An Hoàng Ngọc Phách"
+   ],
+   "explanation": "Tiểu thuyết 'Tố Tâm' của Hoàng Ngọc Phách (bút danh Song An) ra đời năm 1925, mở đầu cho dòng tiểu thuyết lãng mạn hiện đại tại Việt Nam.",
+   "trivia": "Tác phẩm gây nên một làn sóng ái tình lãng mạn mạnh mẽ trong giới thanh niên, học sinh thời kỳ bấy giờ.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "8t6efrki9vwx",
+   "category": "tin",
+   "topic": "tin-cong-nghe",
+   "grade": 12,
+   "level": 4,
+   "content": "Trong kỹ thuật điện tử, linh kiện bán dẫn ba cực có khả năng dẫn dòng điện theo cả hai chiều khi có xung kích ở cực điều khiển G được gọi là gì?",
+   "answer": "Triac",
+   "acceptedAnswers": [
+    "TRIAC"
+   ],
+   "explanation": "Triac (Triode for Alternating Current) là linh kiện bán dẫn gồm ba cực A1, A2 và G, có thể dẫn dòng xoay chiều theo cả hai chiều khi có dòng kích vào cực G.",
+   "trivia": "Triac hoạt động tương đương như hai Thyristor (SCR) mắc song song ngược chiều và dùng chung một cực điều khiển.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "9gi7x71wrwyj7",
+   "category": "toan",
+   "topic": "toan-hang-so",
+   "grade": 12,
+   "level": 4,
+   "content": "Ký hiệu tích phân '∫' (bắt nguồn từ chữ cái S kéo dài của từ 'summa') được nhà toán học nào sử dụng lần đầu tiên vào năm 1675?",
+   "answer": "Gottfried Wilhelm Leibniz",
+   "acceptedAnswers": [
+    "Leibniz",
+    "Gottfried Leibniz"
+   ],
+   "explanation": "Gottfried Wilhelm Leibniz là người độc lập phát minh ra phép tính vi tích phân (cùng thời với Isaac Newton) và sáng tạo ra phần lớn hệ thống ký hiệu vi tích phân hiện đại, bao gồm cả dấu tích phân ∫.",
+   "trivia": "Ký hiệu đạo hàm dx và dy cũng do chính Leibniz đưa vào sử dụng trong toán học.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "9nijkbzravc7",
+   "category": "sinh",
+   "topic": "sinh-ky-luc",
+   "grade": 0,
+   "level": 5,
+   "content": "Loài linh trưởng đặc hữu cực kỳ nguy cấp của Việt Nam, được chọn làm biểu tượng của Vườn quốc gia Cúc Phương, có tên gọi là gì?",
+   "answer": "Voọc mông trắng",
+   "acceptedAnswers": [
+    "Voọc Delacour",
+    "Trachypithecus delacouri"
+   ],
+   "explanation": "Voọc mông trắng (còn gọi là Voọc Delacour) là loài linh trưởng đặc hữu của Việt Nam, sinh sống chủ yếu tại các vùng núi đá vôi ở Ninh Bình, Hà Nam và là biểu tượng của Vườn quốc gia Cúc Phương.",
+   "trivia": "Loài này được nhà điểu học người Mỹ gốc Pháp Jean Théodore Delacour phát hiện năm 1930.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "3hzxagagoqc1",
+   "category": "su",
+   "topic": "su-co-dai-vn",
+   "grade": 0,
+   "level": 5,
+   "content": "Sau khi chọn căn cứ đầm lầy hiểm trở để chỉ huy nghĩa quân đánh du kích chống quân Lương vào thế kỷ VI, danh tướng Triệu Quang Phục được tôn xưng bằng danh hiệu gì?",
+   "answer": "Dạ Trạch Vương",
+   "acceptedAnswers": [],
+   "explanation": "Triệu Quang Phục lui quân về giữ đầm Dạ Trạch (thuộc Hưng Yên ngày nay) áp dụng chiến thuật du kích, đánh bại quân Lương, nhân dân tôn ông là Dạ Trạch Vương (vua đầm Dạ Trạch).",
+   "trivia": "Truyền thuyết kể rằng Triệu Quang Phục đã nhận được móng rồng gắn trên mũ đâu mâu từ thần Chử Đồng Tử để bách chiến bách thắng.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "1ujo2s2wu5y5a",
+   "category": "anh",
+   "topic": "anh-van-hoc",
+   "grade": 0,
+   "level": 4,
+   "content": "In Charles Dickens's famous 1843 novella 'A Christmas Carol', what is the surname of the bitter, cold-hearted old miser who is transformed by visits from three spirits?",
+   "answer": "Scrooge",
+   "acceptedAnswers": [
+    "Ebenezer Scrooge"
+   ],
+   "explanation": "Ebenezer Scrooge is the central character of Charles Dickens's 'A Christmas Carol', whose name has become an English idiom for a stingy or miserly person.",
+   "trivia": "The famous phrase 'Bah, humbug!' is closely associated with Scrooge's initial contempt for Christmas.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "1dfh4k8u5ikbl",
+   "category": "gdcd",
+   "topic": "gdcd-xa-hoi",
+   "grade": 10,
+   "level": 3,
+   "content": "Theo Luật Trẻ em năm 2016 của Việt Nam, trẻ em là người dưới bao nhiêu tuổi?",
+   "answer": "16",
+   "acceptedAnswers": [
+    "16 tuổi",
+    "Mười sáu",
+    "Mười sáu tuổi"
+   ],
+   "explanation": "Điều 1 Luật Trẻ em 2016 quy định: 'Trẻ em là người dưới 16 tuổi'. Trong khi đó, Công ước Liên Hợp Quốc về Quyền trẻ em quy định trẻ em là người dưới 18 tuổi.",
+   "trivia": "Việt Nam là quốc gia đầu tiên ở châu Á và thứ hai trên thế giới phê chuẩn Công ước Liên Hợp Quốc về Quyền trẻ em vào năm 1990.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "fxs52f1u7luuo",
+   "category": "the-thao",
+   "topic": "tt-olympic",
+   "grade": 0,
+   "level": 4,
+   "content": "Thành phố nào là nơi đầu tiên trên thế giới đăng cai cả Thế vận hội Mùa hè (năm 2008) và Thế vận hội Mùa đông (năm 2022)?",
+   "answer": "Bắc Kinh",
+   "acceptedAnswers": [
+    "Beijing"
+   ],
+   "explanation": "Thủ đô Bắc Kinh của Trung Quốc là thành phố duy nhất trong lịch sử từng tổ chức cả Thế vận hội Mùa hè (2008) và Thế vận hội Mùa đông (2022).",
+   "trivia": "Sân vận động Quốc gia Bắc Kinh (Sân vận động Tổ chim) là nơi diễn ra lễ khai mạc của cả hai kỳ Olympic này.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "10td8zu13vuaol",
+   "category": "hoa",
+   "topic": "hoa-chat-doc-nguy-hiem",
+   "grade": 0,
+   "level": 4,
+   "content": "Trong phòng thí nghiệm, để thu gom và xử lý an toàn lượng thủy ngân bị rơi vãi, người ta thường dùng bột của đơn chất nào?",
+   "answer": "Lưu huỳnh",
+   "acceptedAnswers": [
+    "Sulfur",
+    "S"
+   ],
+   "explanation": "Lưu huỳnh phản ứng với thủy ngân ngay ở nhiệt độ thường tạo thành thủy ngân(II) sunfua (HgS) dạng rắn, không bay hơi và ít độc hại, dễ dàng quét dọn.",
+   "trivia": "Phản ứng giữa Hg và S là một trong số ít phản ứng của kim loại với phi kim xảy ra mãnh liệt ngay ở điều kiện thường mà không cần đun nóng.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "td9ys3wujw9x",
+   "category": "ly",
+   "topic": "ly-hat-nhan",
+   "grade": 0,
+   "level": 4,
+   "content": "Hạt phản vật chất tương ứng của electron, có cùng khối lượng nhưng mang điện tích dương +e, được gọi là gì?",
+   "answer": "Positron",
+   "acceptedAnswers": [
+    "Pozitron",
+    "Positronium",
+    "Antielectron"
+   ],
+   "explanation": "Positron (antielectron) là phản hạt của electron, được Carl David Anderson phát hiện bằng thực nghiệm vào năm 1932.",
+   "trivia": "Sự tồn tại của positron từng được nhà vật lý Paul Dirac dự đoán trên lý thuyết từ năm 1928 thông qua phương trình Dirac.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "1qyj7tt1t6l3fl",
+   "category": "nghe-thuat",
+   "topic": "nt-am-nhac-the-gioi",
+   "grade": 11,
+   "level": 5,
+   "content": "Bản Giao hưởng số 9 mang tên 'Từ thế giới mới' (From the New World) là kiệt tác của nhà soạn nhạc nổi tiếng người Séc nào?",
+   "answer": "Antonín Dvořák",
+   "acceptedAnswers": [
+    "Antonin Dvorak",
+    "Dvořák",
+    "Dvorak"
+   ],
+   "explanation": "Bản Giao hưởng số 9 cung Mi thứ Op. 95 'Từ thế giới mới' do Antonín Dvořák sáng tác năm 1893 khi ông đang làm Giám đốc Nhạc viện Quốc gia Mỹ tại New York.",
+   "trivia": "Bản thu âm Giao hưởng số 9 của Dvořák đã được nhà du hành Neil Armstrong mang theo lên Mặt Trăng trong sứ mệnh Apollo 11 năm 1969.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "1hbud798wdoq2",
+   "category": "dia",
+   "topic": "dia-kinh-te-vn",
+   "grade": 10,
+   "level": 5,
+   "content": "Tỉnh duy nhất nào ở vùng Tây Nguyên có chung đường biên giới với cả hai quốc gia Lào và Campuchia?",
+   "answer": "Kon Tum",
+   "acceptedAnswers": [],
+   "explanation": "Tỉnh Kon Tum có ngã ba Đông Dương nổi tiếng (gần cửa khẩu quốc tế Bờ Y), nơi tiếp giáp biên giới giữa ba nước Việt Nam, Lào và Campuchia.",
+   "trivia": "Điểm tiếp giáp ngã ba biên giới Việt Nam - Lào - Campuchia nằm trên đỉnh đồi cao hơn 1.000 m thuộc huyện Ngọc Hồi, tỉnh Kon Tum.",
+   "createdAt": 1796774721518,
+   "status": "new"
+  },
+  {
+   "fp": "14yepnw1w7ytvm",
+   "category": "the-thao",
+   "topic": "tt-bong-da",
+   "grade": 0,
+   "level": 4,
+   "content": "Đội tuyển bóng đá nam quốc gia châu Á đầu tiên và duy nhất từng giành quyền vào tới vòng bán kết của một kỳ FIFA World Cup là đội tuyển nào?",
+   "answer": "Hàn Quốc",
+   "acceptedAnswers": [
+    "South Korea",
+    "Đội tuyển Hàn Quốc"
+   ],
+   "explanation": "Tại World Cup 2002 do Hàn Quốc và Nhật Bản đồng đăng cai, đội tuyển Hàn Quốc dưới sự dẫn dắt của HLV Guus Hiddink đã xuất sắc lọt vào đến vòng bán kết.",
+   "trivia": "Hàn Quốc cũng là đại diện châu Á tham dự nhiều vòng chung kết World Cup nhất trong lịch sử với 11 lần liên tiếp từ năm 1986 đến 2022.",
+   "createdAt": 1796774721518,
+   "status": "new"
   }
  ]
 }
