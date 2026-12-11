@@ -318,6 +318,241 @@
    "trivia": "Hàn Quốc cũng là đại diện châu Á tham dự nhiều vòng chung kết World Cup nhất trong lịch sử với 11 lần liên tiếp từ năm 1986 đến 2022.",
    "createdAt": 1796774721518,
    "status": "new"
+  },
+  {
+   "fp": "1uxqc0k14jibtk",
+   "category": "chung",
+   "topic": "chung-doi-song",
+   "grade": 0,
+   "level": 3,
+   "content": "Kỹ thuật nấu nướng bằng cách đặt thực phẩm vào túi hút chân không kín rồi ngâm trong nước ở nhiệt độ thấp được kiểm soát chính xác có tên gọi tiếng Pháp là gì?",
+   "answer": "Sous-vide",
+   "acceptedAnswers": [
+    "Sous vide",
+    "Sousvide"
+   ],
+   "explanation": "Sous-vide (tiếng Pháp nghĩa là 'dưới chân không') là kỹ thuật nấu nướng hiện đại giúp thực phẩm chín đều, giữ trọn hương vị và độ ẩm tự nhiên.",
+   "trivia": "Kỹ thuật này được phát triển từ giữa thế kỷ 20 và bắt đầu được ứng dụng rộng rãi trong ẩm thực cao cấp nhờ đầu bếp Georges Pralus vào năm 1974.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "13nzs3uzitcc6",
+   "category": "gdcd",
+   "topic": "gdcd-triet-hoc",
+   "grade": 0,
+   "level": 4,
+   "content": "Nhà triết học và thần học người Đan Mạch thế kỷ 19 nào được giới học thuật công nhận rộng rãi là 'cha đẻ của chủ nghĩa hiện sinh'?",
+   "answer": "Søren Kierkegaard",
+   "acceptedAnswers": [
+    "Kierkegaard",
+    "Soren Kierkegaard"
+   ],
+   "explanation": "Søren Kierkegaard (1813–1855) đặt nền móng cho triết học hiện sinh với các tác phẩm bàn sâu về sự tự do, âu lo và đức tin của cá nhân như 'Hoặc là... hoặc là' (Enten-Eller).",
+   "trivia": "Nhiều tác phẩm kinh điển của Kierkegaard được ông xuất bản dưới các bút danh khác nhau để phản ánh nhiều góc nhìn triết học độc lập.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "zjanfktv7xz8",
+   "category": "ly",
+   "topic": "ly-song-dao-dong",
+   "grade": 0,
+   "level": 4,
+   "content": "Trong âm học thực nghiệm, những họa văn hình học đối xứng tạo bởi các hạt mịn trên một tấm phẳng kim loại bị kích thích rung ở tần số cộng hưởng được gọi là hình gì?",
+   "answer": "Hình Chladni",
+   "acceptedAnswers": [
+    "Chladni",
+    "Hoa văn Chladni"
+   ],
+   "explanation": "Hiện tượng này do nhà vật lý người Đức Ernst Chladni mô tả năm 1787; cát tập trung ở các đường nút sóng dừng tạo nên các họa văn Chladni đẹp mắt.",
+   "trivia": "Ernst Chladni thường được mệnh danh là 'cha đẻ của âm học' nhờ phát minh ra phương pháp trực quan hóa sóng âm này.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "1p2omhlwno2ch",
+   "category": "dia",
+   "topic": "dia-kinh-te-vn",
+   "grade": 12,
+   "level": 4,
+   "content": "Nhà máy thủy điện nào có công suất lắp máy lớn nhất khu vực Bắc Trung Bộ tính đến nay, nằm trên dòng sông Lam thuộc tỉnh Nghệ An?",
+   "answer": "Bản Vẽ",
+   "acceptedAnswers": [
+    "Thủy điện Bản Vẽ"
+   ],
+   "explanation": "Thủy điện Bản Vẽ có công suất thiết kế 320 MW, đặt tại huyện Tương Dương, tỉnh Nghệ An, là công trình thủy điện lớn nhất vùng Bắc Trung Bộ.",
+   "trivia": "Hồ chứa của thủy điện Bản Vẽ còn đóng vai trò điều tiết lũ và cấp nước sinh hoạt, tưới tiêu cho hạ lưu sông Lam trong mùa khô hạn.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "y4txf29551i1",
+   "category": "anh",
+   "topic": "anh-thanh-ngu",
+   "grade": 0,
+   "level": 5,
+   "content": "Complete the English idiom meaning 'extremely rare or virtually non-existent': 'As scarce as hen's ___'.",
+   "answer": "teeth",
+   "acceptedAnswers": [
+    "tooth"
+   ],
+   "explanation": "Thành ngữ 'as scarce as hen's teeth' (hiếm như răng gà) bắt nguồn từ thực tế loài gà không có răng, dùng để chỉ những thứ cực kỳ hiếm gặp hoặc hoàn toàn không tồn tại.",
+   "trivia": "Thành ngữ này bắt đầu xuất hiện trong văn bản tiếng Anh từ giữa thế kỷ 19 tại Mỹ trước khi trở nên phổ biến toàn cầu.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "j93jf7ej2owm",
+   "category": "tin",
+   "topic": "tin-lap-trinh",
+   "grade": 0,
+   "level": 5,
+   "content": "Cấu trúc dữ liệu cây tìm kiếm nhị phân tự cân bằng đầu tiên trong khoa học máy tính, được đề xuất năm 1962 bởi hai nhà toán học Liên Xô, có tên gọi là cây gì?",
+   "answer": "Cây AVL",
+   "acceptedAnswers": [
+    "AVL",
+    "AVL tree"
+   ],
+   "explanation": "Cây AVL được đặt tên theo hai nhà phát minh Georgy Adelson-Velsky và Evgenii Landis, trong đó độ cao của hai cây con tại mọi nút chỉ chênh lệch tối đa là 1.",
+   "trivia": "Nhờ tính chất tự cân bằng sau các phép xoay, các thao tác tìm kiếm, chèn và xóa trên cây AVL luôn đảm bảo độ phức tạp thời gian là O(log n).",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "1az9n3jetluhl",
+   "category": "sinh",
+   "topic": "sinh-tien-hoa",
+   "grade": 0,
+   "level": 4,
+   "content": "Quy tắc sinh thái học nào phát biểu rằng các phần nhô ra của cơ thể (như tai, đuôi, chi) ở động vật hằng nhiệt sống ở vùng lạnh thường ngắn hơn so với họ hàng ở xứ nóng?",
+   "answer": "Quy tắc Allen",
+   "acceptedAnswers": [
+    "Allen"
+   ],
+   "explanation": "Quy tắc Allen (đưa ra bởi Joel Asaph Allen năm 1877) giải thích rằng phần phụ ngắn hơn giúp giảm diện tích tiếp xúc bề mặt, từ đó hạn chế tối đa sự mất nhiệt ở môi trường lạnh.",
+   "trivia": "Ví dụ kinh điển của quy tắc này là tai của cáo Bắc Cực rất nhỏ và tròn, trong khi tai của cáo Fennec sống ở sa mạc Sahara lại rất to để tỏa nhiệt.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "l39r9sc6fbtm",
+   "category": "ly",
+   "topic": "ly-dien",
+   "grade": 11,
+   "level": 3,
+   "content": "Khi một hạt mang điện chuyển động với vận tốc ban đầu vuông góc với các đường sức của một từ trường đều, quỹ đạo chuyển động của hạt là hình gì?",
+   "answer": "Đường tròn",
+   "acceptedAnswers": [
+    "Hình tròn",
+    "Vòng tròn"
+   ],
+   "explanation": "Lực Lo-ren-xơ tác dụng lên hạt luôn vuông góc với vận tốc của hạt, đóng vai trò là lực hướng tâm làm cho hạt chuyển động tròn đều.",
+   "trivia": "Bán kính quỹ đạo tròn của hạt mang điện chuyển động trong từ trường đều được tính bằng công thức r = mv/(|q|B).",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "1h4i1sqodon04",
+   "category": "the-thao",
+   "topic": "tt-vn",
+   "grade": 0,
+   "level": 4,
+   "content": "Nữ võ sĩ nào đã giành tấm huy chương đầu tiên (huy chương bạc môn Taekwondo) cho thể thao Việt Nam tại đấu trường Thế vận hội Olympic mùa hè năm 2000?",
+   "answer": "Trần Hiếu Ngân",
+   "acceptedAnswers": [
+    "Hiếu Ngân"
+   ],
+   "explanation": "Võ sĩ Trần Hiếu Ngân giành huy chương bạc ở hạng cân dưới 57 kg nữ tại Olympic Sydney 2000, mở ra trang sử có huy chương Olympic cho Việt Nam.",
+   "trivia": "Trần Hiếu Ngân sinh năm 1973 tại Phú Yên, sau khi giải nghệ cô chuyển sang công tác huấn luyện tại TP. Hồ Chí Minh.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "1ub50pnwljri2",
+   "category": "anh",
+   "topic": "anh-van-hoc",
+   "grade": 0,
+   "level": 4,
+   "content": "Which play by William Shakespeare features the famous and bizarre stage direction: 'Exit, pursued by a bear'?",
+   "answer": "The Winter's Tale",
+   "acceptedAnswers": [
+    "The Winters Tale"
+   ],
+   "explanation": "'Exit, pursued by a bear' là chỉ dẫn sân khấu nổi tiếng ở Hồi III, Cảnh 3 của vở kịch 'The Winter's Tale' (Câu chuyện mùa đông) khi nhân vật Antigonus bị gấu đuổi.",
+   "trivia": "Đây được coi là một trong những chỉ dẫn sân khấu nổi tiếng và độc đáo nhất trong toàn bộ sự nghiệp sáng tác kịch của Shakespeare.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "1vwnzek1vmi5hw",
+   "category": "nghe-thuat",
+   "topic": "nt-am-nhac-vn",
+   "grade": 0,
+   "level": 5,
+   "content": "Khi diễn tấu đàn K'ni của các dân tộc Tây Nguyên, nghệ nhân ngậm một sợi chỉ nối từ dây đàn vào bộ phận nào trên khuôn mặt để đóng vai trò như bầu cộng hưởng thay đổi âm sắc?",
+   "answer": "Miệng",
+   "acceptedAnswers": [
+    "Khoang miệng",
+    "Vòm miệng"
+   ],
+   "explanation": "Đàn K'ni không có bầu cộng hưởng bằng gỗ hay quả bầu như các nhạc cụ dây khác; nghệ nhân ngậm một đầu sợi dây (có gắn vảy sừng hoặc màng mỏng) vào khoang miệng để biến vòm miệng thành bầu cộng hưởng mô phỏng tiếng người.",
+   "trivia": "Nhờ kỹ thuật uốn lưỡi và khẩu hình của người chơi, đàn K'ni có khả năng phát ra những âm thanh nức nở như tiếng khóc, tiếng thì thầm trò chuyện.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "3kydyfhqmjo0",
+   "category": "tin",
+   "topic": "tin-lap-trinh",
+   "grade": 11,
+   "level": 3,
+   "content": "Trong lập trình, mọi hàm đệ quy bắt buộc phải bao gồm bước gọi đệ quy và phần nào để kết thúc quá trình lặp và tránh việc tràn bộ nhớ?",
+   "answer": "Điều kiện dừng",
+   "acceptedAnswers": [
+    "Điểm dừng",
+    "Trường hợp cơ sở",
+    "Phần cơ sở",
+    "Base case"
+   ],
+   "explanation": "Trường hợp cơ sở (base case) hay điều kiện dừng là điều kiện xác định để hàm trả về giá trị trực tiếp mà không gọi lại chính nó nữa.",
+   "trivia": "Nếu hàm đệ quy không có điều kiện dừng hợp lệ, chương trình sẽ gọi vô hạn lần cho đến khi gặp lỗi tràn ngăn xếp (Stack Overflow).",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "1e2u1mo15ieqa4",
+   "category": "hoa",
+   "topic": "hoa-cau-tao-chat",
+   "grade": 12,
+   "level": 4,
+   "content": "Kim loại chuyển tiếp thuộc chu kỳ 4 nào có cấu hình electron bất thường ở trạng thái cơ bản là [Ar] 3d^5 4s^1 nhằm đạt trạng thái bán bão hòa bền vững?",
+   "answer": "Crom",
+   "acceptedAnswers": [
+    "Cr",
+    "Chromium"
+   ],
+   "explanation": "Crom (Z = 24) có một electron ở phân lớp 4s nhảy sang phân lớp 3d để đạt cấu hình bán bão hòa 3d^5 4s^1 có năng lượng bền vững hơn cấu hình giả định 3d^4 4s^2.",
+   "trivia": "Crom là kim loại cứng nhất trong tất cả các kim loại tự nhiên, đạt độ cứng khoảng 8,5 trên thang Mohs.",
+   "createdAt": 1796970956196,
+   "status": "new"
+  },
+  {
+   "fp": "5b5rt214adzxi",
+   "category": "dia",
+   "topic": "dia-tu-nhien-vn",
+   "grade": 0,
+   "level": 5,
+   "content": "Dãy núi nào là một nhánh của dãy Trường Sơn Bắc đâm ngang ra biển Đông, được xem là ranh giới tự nhiên giữa hai miền khí hậu phía Bắc và phía Nam của nước ta?",
+   "answer": "Bạch Mã",
+   "acceptedAnswers": [
+    "Dãy Bạch Mã",
+    "Núi Bạch Mã"
+   ],
+   "explanation": "Dãy núi Bạch Mã (nơi có đèo Hải Vân) đóng vai trò như một bức tường thành ngăn chặn gió mùa Đông Bắc tràn sâu xuống phía Nam, tạo nên ranh giới khí hậu đặc trưng của Việt Nam.",
+   "trivia": "Đỉnh cao nhất của dãy Bạch Mã là Hải Vọng Đài với độ cao 1.450 m so với mực nước biển, nơi du khách có thể phóng tầm mắt ngắm vịnh Lăng Cô và đầm Cầu Hai.",
+   "createdAt": 1796970956196,
+   "status": "new"
   }
  ]
 }
