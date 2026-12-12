@@ -553,6 +553,237 @@
    "trivia": "Đỉnh cao nhất của dãy Bạch Mã là Hải Vọng Đài với độ cao 1.450 m so với mực nước biển, nơi du khách có thể phóng tầm mắt ngắm vịnh Lăng Cô và đầm Cầu Hai.",
    "createdAt": 1796970956196,
    "status": "new"
+  },
+  {
+   "fp": "qtavqu1hjgnkf",
+   "category": "chung",
+   "topic": "chung-sach",
+   "grade": 0,
+   "level": 3,
+   "content": "Tác phẩm khoa học phổ thông nổi tiếng 'Sapiens: Lược sử loài người' xuất bản lần đầu năm 2011 do giáo sư, nhà sử học người Israel nào chắp bút?",
+   "answer": "Yuval Noah Harari",
+   "acceptedAnswers": [
+    "Harari"
+   ],
+   "explanation": "Yuval Noah Harari là tác giả của bộ ba cuốn sách nổi tiếng toàn cầu gồm 'Sapiens: Lược sử loài người', 'Homo Deus: Lược sử tương lai' và '21 bài học cho thế kỷ 21'.",
+   "trivia": "Bản thảo ban đầu của cuốn sách 'Sapiens' được viết bằng tiếng Hebrew và bị nhiều nhà xuất bản từ chối trước khi trở thành hiện tượng toàn cầu.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "16d9xug3gb23e",
+   "category": "gdcd",
+   "topic": "gdcd-dao-duc",
+   "grade": 0,
+   "level": 4,
+   "content": "Hiện tượng tâm lý xã hội khi sự hiện diện của những người xung quanh làm giảm tinh thần trách nhiệm và xu hướng giúp đỡ nạn nhân trong cơn hoạn nạn được gọi là hiệu ứng gì?",
+   "answer": "Hiệu ứng người ngoài cuộc",
+   "acceptedAnswers": [
+    "Hiệu ứng người đứng xem",
+    "Hiệu ứng bàng quan",
+    "Bystander effect"
+   ],
+   "explanation": "Hiệu ứng người ngoài cuộc (Bystander effect) được hai nhà tâm lý học Bibb Latané và John Darley nghiên cứu sâu sau vụ sát hại Kitty Genovese năm 1964 tại New York.",
+   "trivia": "Nguyên nhân cốt lõi của hiệu ứng này là do 'sự khuếch tán trách nhiệm' (diffusion of responsibility) khi mỗi cá nhân đều nghĩ người khác sẽ hành động.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "1gqksmzjtlsdz",
+   "category": "dia",
+   "topic": "dia-ky-luc",
+   "grade": 0,
+   "level": 4,
+   "content": "Eo biển tự nhiên rộng nhất thế giới nối liền Đại Tây Dương với Thái Bình Dương, nằm giữa mũi Horn (Nam Mỹ) và quần đảo Nam Shetland (châu Nam Cực), có tên là gì?",
+   "answer": "Eo biển Drake",
+   "acceptedAnswers": [
+    "Drake"
+   ],
+   "explanation": "Eo biển Drake có chiều rộng khoảng 800 km, nổi tiếng là vùng biển nguy hiểm nhất thế giới với sóng lớn và gió bão liên tục.",
+   "trivia": "Eo biển được đặt theo tên của Francis Drake, nhà hàng hải người Anh đã đi vòng quanh thế giới vào thế kỷ 16.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "1brrhzw1i7kyb2",
+   "category": "the-thao",
+   "topic": "tt-olympic",
+   "grade": 0,
+   "level": 4,
+   "content": "Linh vật chính thức đầu tiên trong lịch sử các kỳ Thế vận hội Mùa hè là chú chó giống dachshund có tên là gì tại Olympic München 1972?",
+   "answer": "Waldi",
+   "acceptedAnswers": [],
+   "explanation": "Waldi là linh vật chính thức đầu tiên được công nhận tại một kỳ Thế vận hội Mùa hè, đại diện cho lòng kiên trì và sự dẻo dai của các vận động viên.",
+   "trivia": "Tuyến đường chạy marathon của Olympic 1972 tại München được ban tổ chức thiết kế uốn lượn phỏng theo hình dáng của chú chó Waldi.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "eatn961bezy3b",
+   "category": "anh",
+   "topic": "anh-van-hoc",
+   "grade": 0,
+   "level": 5,
+   "content": "In William Shakespeare's tragedy 'Macbeth', what is the name of Macbeth's fellow general whose ghost appears to haunt him at a royal banquet?",
+   "answer": "Banquo",
+   "acceptedAnswers": [],
+   "explanation": "Banquo was Macbeth's ally until Macbeth had him murdered because the witches prophesied that Banquo's descendants would become kings.",
+   "trivia": "King James I of England, who ruled during Shakespeare's time, claimed to be a direct descendant of the historical Banquo.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "1b9nfvfcrdr0d",
+   "category": "hoa",
+   "topic": "hoa-huu-co",
+   "grade": 0,
+   "level": 5,
+   "content": "Chất dẻo hoàn toàn tổng hợp đầu tiên trên thế giới được Leo Baekeland thương mại hóa vào năm 1907 từ phản ứng giữa phenol và fomanđehit có tên gọi là gì?",
+   "answer": "Bakelite",
+   "acceptedAnswers": [
+    "Bakelit",
+    "Nhựa bakelite"
+   ],
+   "explanation": "Bakelite là một loại nhựa nhiệt rắn (phenol-fomanđehit) có tính cách điện và chịu nhiệt rất cao, mở ra kỷ nguyên đồ nhựa nhân tạo của nhân loại.",
+   "trivia": "Nhờ đặc tính cách điện và bền bỉ, Bakelite từng được sử dụng để làm vỏ điện thoại quay số, radio, cờ bida và linh kiện động cơ máy bay.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "otwqyehdiei4",
+   "category": "ly",
+   "topic": "ly-song-dao-dong",
+   "grade": 0,
+   "level": 4,
+   "content": "Theo tiêu chuẩn âm học quốc tế ISO 16, nốt La giữa (ký hiệu A4) dùng làm cao độ chuẩn để lên dây cho các nhạc cụ trong dàn nhạc có tần số bằng bao nhiêu Hertz?",
+   "answer": "440",
+   "acceptedAnswers": [
+    "440 Hz"
+   ],
+   "explanation": "Tần số 440 Hz (được gọi là âm chuẩn A440 hay Stuttgart pitch) đã được công nhận làm cao độ chuẩn quốc tế cho dàn nhạc giao hưởng từ năm 1939.",
+   "trivia": "Trước khi có tiêu chuẩn 440 Hz, các quốc gia và thời kỳ khác nhau đã sử dụng âm thoa chuẩn dao động trong khoảng từ 400 Hz đến 460 Hz.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "10fyuoc8as3cg",
+   "category": "gdcd",
+   "topic": "gdcd-kinh-te",
+   "grade": 0,
+   "level": 3,
+   "content": "Hiệu ứng tâm lý trong kinh tế học miêu tả việc người tiêu dùng có xu hướng mua nhiều hàng hóa xa xỉ hơn khi giá của chúng tăng nhằm thể hiện đẳng cấp xã hội được gọi là hiệu ứng gì?",
+   "answer": "Hiệu ứng Veblen",
+   "acceptedAnswers": [
+    "Veblen effect",
+    "Hiệu ứng Veblen"
+   ],
+   "explanation": "Hiệu ứng Veblen được đặt theo tên nhà kinh tế học Thorstein Veblen, phản ánh hiện tượng hàng hóa xa xỉ có lượng cầu tăng khi giá tăng.",
+   "trivia": "Hàng hóa tuân theo hiện tượng này được gọi là hàng hóa Veblen, đi ngược lại quy luật cầu thông thường.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "kqf6151u3gu3t",
+   "category": "toan",
+   "topic": "toan-so-hoc",
+   "grade": 10,
+   "level": 4,
+   "content": "Tích của tất cả các ước nguyên dương của số 12 bằng bao nhiêu?",
+   "answer": "1728",
+   "acceptedAnswers": [
+    "1.728"
+   ],
+   "explanation": "Số 12 có các ước nguyên dương là 1, 2, 3, 4, 6, 12 (gồm 6 ước). Tích của chúng là 12^(6/2) = 12^3 = 1728.",
+   "trivia": "Công thức tổng quát tính tích các ước của n có d(n) ước nguyên dương là n^(d(n)/2).",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "1dlrty7n8fzk",
+   "category": "ly",
+   "topic": "ly-nhiet",
+   "grade": 0,
+   "level": 4,
+   "content": "Hiệu ứng nhiệt học miêu tả hiện tượng chất lỏng khi tiếp xúc với bề mặt có nhiệt độ cao hơn nhiều so với điểm sôi của nó sẽ tạo ra một lớp hơi cách nhiệt giúp giọt chất lỏng lơ lửng được gọi là hiệu ứng gì?",
+   "answer": "Hiệu ứng Leidenfrost",
+   "acceptedAnswers": [
+    "Leidenfrost effect",
+    "Leidenfrost"
+   ],
+   "explanation": "Hiệu ứng Leidenfrost xảy ra khi chất lỏng tiếp xúc với bề mặt nóng hơn điểm sôi rất nhiều, lớp hơi sinh ra đóng vai trò như lớp đệm cách nhiệt.",
+   "trivia": "Hiện tượng này được mô tả lần đầu bởi Johann Gottlob Leidenfrost vào năm 1756.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "2tyjma1v6dvtn",
+   "category": "hoa",
+   "topic": "hoa-chat-doc-nguy-hiem",
+   "grade": 11,
+   "level": 4,
+   "content": "Muối Mohr thường được sử dụng làm chất chuẩn độ chuẩn trong phòng thí nghiệm hóa học là muối kép ngậm nước của amoni và kim loại nào?",
+   "answer": "Sắt",
+   "acceptedAnswers": [
+    "Fe",
+    "Sắt(II)",
+    "Iron"
+   ],
+   "explanation": "Muối Mohr có công thức hóa học là (NH4)2Fe(SO4)2·6H2O, chứa ion Fe2+ bền hơn muối FeSO4 thông thường trước quá trình oxy hóa trong không khí.",
+   "trivia": "Muối Mohr được đặt theo tên của nhà hóa học người Đức Karl Friedrich Mohr.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "811jv0kqqeh2",
+   "category": "chung",
+   "topic": "chung-sach",
+   "grade": 0,
+   "level": 5,
+   "content": "Trong cuốn sách \"Nguồn gốc các loài\" (1859), Charles Darwin đã lấy ví dụ cụ thể về sự biến đổi kích thước và hình dạng mỏ của loài chim nào tại quần đảo Galápagos để minh họa cho chọn lọc tự nhiên?",
+   "answer": "Chim sẻ",
+   "acceptedAnswers": [
+    "Chim sẻ Darwin",
+    "Sẻ Darwin",
+    "Chim sẻ Galapagos"
+   ],
+   "explanation": "Darwin đã nghiên cứu khoảng 15 loài chim sẻ (Darwin's finches) trên quần đảo Galápagos với hình dạng mỏ thích nghi với từng loại thức ăn khác nhau.",
+   "trivia": "Mặc dù thường được gọi là 'chim sẻ của Darwin', nhóm chim này thực chất thuộc họ Tanagers (Thraupidae) chứ không phải họ Sẻ thực sự.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "1ge1chw14hi9xw",
+   "category": "tin",
+   "topic": "tin-may-tinh",
+   "grade": 10,
+   "level": 5,
+   "content": "Phương pháp lưu trữ số âm trong máy tính bằng cách đảo tất cả các bit của số dương tương ứng rồi cộng thêm 1 được gọi là biểu diễn bù mấy?",
+   "answer": "Bù 2",
+   "acceptedAnswers": [
+    "Bù hai",
+    "Two's complement",
+    "2"
+   ],
+   "explanation": "Hệ thống bù 2 (two's complement) là phương pháp chuẩn được hầu hết kiến trúc CPU hiện đại sử dụng để biểu diễn số nguyên có dấu trong hệ nhị phân.",
+   "trivia": "Biểu diễn bù 2 giúp CPU thực hiện phép trừ thông qua mạch cộng mà không cần mạch trừ riêng biệt.",
+   "createdAt": 1797057177598,
+   "status": "new"
+  },
+  {
+   "fp": "az4rbm18hph3b",
+   "category": "hoa",
+   "topic": "hoa-lich-su",
+   "grade": 0,
+   "level": 4,
+   "content": "Nhà hóa học người Đức nào đã cùng với Carl Bosch phát triển quy trình tổng hợp amoniac trực tiếp từ nitơ và hydro dưới áp suất cao, mang lại giải Nobel Hóa học năm 1918?",
+   "answer": "Fritz Haber",
+   "acceptedAnswers": [
+    "Haber"
+   ],
+   "explanation": "Fritz Haber đã phát minh ra quy trình Haber-Bosch giúp sản xuất amoniac ở quy mô công nghiệp từ N2 và H2.",
+   "trivia": "Quy trình Haber-Bosch đã làm nền tảng cho ngành sản xuất phân bón hóa học hiện đại, nuôi sống hàng tỷ người trên Trái Đất.",
+   "createdAt": 1797057177598,
+   "status": "new"
   }
  ]
 }
