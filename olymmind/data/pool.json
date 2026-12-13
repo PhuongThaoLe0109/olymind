@@ -784,6 +784,477 @@
    "trivia": "Quy trình Haber-Bosch đã làm nền tảng cho ngành sản xuất phân bón hóa học hiện đại, nuôi sống hàng tỷ người trên Trái Đất.",
    "createdAt": 1797057177598,
    "status": "new"
+  },
+  {
+   "fp": "1sx7adh3v1dlm",
+   "category": "gdcd",
+   "topic": "gdcd-kinh-te",
+   "grade": 0,
+   "level": 3,
+   "content": "Quy luật kinh tế nào phát biểu rằng 'đồng tiền xấu sẽ đuổi đồng tiền tốt' ra khỏi lưu thông?",
+   "answer": "Quy luật Gresham",
+   "acceptedAnswers": [
+    "Gresham",
+    "Định luật Gresham",
+    "Gresham's law"
+   ],
+   "explanation": "Quy luật Gresham mang tên nhà tài chính người Anh Thomas Gresham, mô tả hiện tượng khi hai loại tiền tệ cùng lưu hành hợp pháp nhưng có giá trị nội tại khác nhau, người dân sẽ giữ lại tiền tốt và tiêu tiền xấu.",
+   "trivia": "Hiện tượng này từng được nhà thiên văn học Nicolaus Copernicus ghi nhận trước cả Thomas Gresham.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1dwim6j14u9p8u",
+   "category": "su",
+   "topic": "su-le-nguyen",
+   "grade": 0,
+   "level": 4,
+   "content": "Bộ chính sử lớn 'Khâm định Việt sử Thông giám cương mục' được biên soạn theo chỉ dụ của vị vua nào triều Nguyễn?",
+   "answer": "Tự Đức",
+   "acceptedAnswers": [
+    "Vua Tự Đức",
+    "Nguyễn Dực Tông"
+   ],
+   "explanation": "Bộ sách được Quốc sử quán triều Nguyễn biên soạn theo lệnh của vua Tự Đức bắt đầu từ năm 1856 và hoàn thành khắc in năm 1884.",
+   "trivia": "Bộ sử này được biên soạn phỏng theo thể văn 'cương mục' của học giả Chu Hy thời Tống.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "q2x7j0c59jhc",
+   "category": "the-thao",
+   "topic": "tt-vn",
+   "grade": 0,
+   "level": 4,
+   "content": "Kỳ thủ nào trở thành Đại kiện tướng cờ vua quốc tế (GM) đầu tiên trong lịch sử thể thao Việt Nam vào năm 1995?",
+   "answer": "Đào Thiên Hải",
+   "acceptedAnswers": [
+    "Dao Thien Hai"
+   ],
+   "explanation": "Năm 1995, Đào Thiên Hải được FIDE phong danh hiệu Đại kiện tướng quốc tế, trở thành người đầu tiên của Việt Nam đạt được cột mốc này.",
+   "trivia": "Trước đó, vào năm 1993, Đào Thiên Hải từng giành chức vô địch cờ vua U16 thế giới tại Slovakia.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "gm89tv161h4zo",
+   "category": "van",
+   "topic": "van-ngoai-sgk",
+   "grade": 0,
+   "level": 4,
+   "content": "Ngôi làng giả tưởng nào là bối cảnh chính cho các thế hệ của dòng họ Buendía trong tiểu thuyết 'Trăm năm cô đơn' của Gabriel García Márquez?",
+   "answer": "Macondo",
+   "acceptedAnswers": [
+    "Làng Macondo"
+   ],
+   "explanation": "Macondo là ngôi làng hư cấu do nhân vật José Arcadio Buendía lập nên giữa rừng rậm nhiệt đới, lấy cảm hứng từ quê hương Aracataca của tác giả.",
+   "trivia": "Márquez tình cờ nhìn thấy cái tên Macondo trên biển hiệu của một đồn điền trồng chuối khi ông đi tàu hỏa thời thơ ấu.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "67yq65yx54kw",
+   "category": "sinh",
+   "topic": "sinh-thuc-vat",
+   "grade": 10,
+   "level": 5,
+   "content": "Ở rễ cây, đai Caspary - cấu trúc ngăn chặn dòng vận chuyển nước và khoáng theo con đường gian bào - nằm ở lớp tế bào nào?",
+   "answer": "Nội bì",
+   "acceptedAnswers": [
+    "Tế bào nội bì",
+    "Vòng nội bì",
+    "Endodermis"
+   ],
+   "explanation": "Đai Caspary là dải suberin không thấm nước nằm ở thành xuyên tâm và thành ngang của các tế bào nội bì rễ, buộc nước phải chuyển sang con đường tế bào chất.",
+   "trivia": "Cấu trúc này được đặt theo tên của nhà thực vật học người Đức Robert Caspary, người đầu tiên mô tả nó vào năm 1865.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "8xvxtjl91f6k",
+   "category": "chung",
+   "topic": "chung-sach",
+   "grade": 0,
+   "level": 5,
+   "content": "Charles Darwin đã thực hiện chuyến khảo sát tự nhiên vòng quanh thế giới (1831-1836) trên con tàu thám hiểm nào của Hải quân Hoàng gia Anh?",
+   "answer": "HMS Beagle",
+   "acceptedAnswers": [
+    "Beagle",
+    "Tàu Beagle"
+   ],
+   "explanation": "Chuyến đi lịch sử kéo dài gần 5 năm trên tàu HMS Beagle dưới quyền chỉ huy của thuyền trưởng Robert FitzRoy đã cung cấp các tư liệu then chốt cho Darwin xây dựng thuyết tiến hóa.",
+   "trivia": "Ban đầu, chuyến thám hiểm của tàu Beagle dự kiến chỉ kéo dài hai năm để khảo sát thủy văn bờ biển Nam Mỹ.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1jlww861tdnmyy",
+   "category": "nghe-thuat",
+   "topic": "nt-van-hoa-truyen-thong",
+   "grade": 0,
+   "level": 4,
+   "content": "Làng Chuông thuộc huyện Thanh Oai, thành phố Hà Nội nổi tiếng trên cả nước với nghề thủ công truyền thống làm sản phẩm gì?",
+   "answer": "Nón lá",
+   "acceptedAnswers": [
+    "Nón",
+    "Làm nón",
+    "Chiếc nón lá"
+   ],
+   "explanation": "Làng Chuông (xã Phương Trung, Thanh Oai, Hà Nội) là làng nghề làm nón lá truyền thống nổi tiếng hàng trăm năm nay tại vùng đồng bằng Bắc Bộ.",
+   "trivia": "Trước kia, làng Chuông sản xuất nhiều loại nón như nón ba tầm, nón chóp nhọn, nón quai thao dùng cho tầng lớp quý tộc và lễ hội.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "16j36vw16bpono",
+   "category": "tin",
+   "topic": "tin-lich-su",
+   "grade": 0,
+   "level": 3,
+   "content": "Nhà lập trình viên người Hà Lan nào là tác giả sáng tạo ra ngôn ngữ lập trình Python, được phát hành lần đầu vào năm 1991?",
+   "answer": "Guido van Rossum",
+   "acceptedAnswers": [
+    "Van Rossum",
+    "Guido"
+   ],
+   "explanation": "Guido van Rossum bắt đầu phát triển ngôn ngữ Python vào cuối những năm 1980 tại CWI (Hà Lan) và công bố vào năm 1991.",
+   "trivia": "Tên gọi 'Python' được lấy cảm hứng từ chương trình hài kịch của đài BBC mang tên 'Monty Python's Flying Circus' chứ không phải từ loài trăn.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1ur25ni1wvk29w",
+   "category": "anh",
+   "topic": "anh-van-hoa",
+   "grade": 0,
+   "level": 4,
+   "content": "In Herman Melville's classic 1851 novel 'Moby-Dick', what is the name of the monomaniacal captain of the whaling ship Pequod?",
+   "answer": "Captain Ahab",
+   "acceptedAnswers": [
+    "Ahab"
+   ],
+   "explanation": "Captain Ahab is the obsessive captain of the Pequod whose relentless quest for vengeance against the white whale Moby Dick drives the narrative.",
+   "trivia": "Ahab lost one of his legs to Moby Dick, leading him to wear a prosthesis carved from a sperm whale's jawbone.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1gojjix1my8avl",
+   "category": "ly",
+   "topic": "ly-quang",
+   "grade": 0,
+   "level": 4,
+   "content": "Khi ánh sáng truyền đến mặt phân cách giữa hai môi trường trong suốt dưới một góc tới xác định thì ánh sáng phản xạ bị phân cực hoàn toàn phẳng. Góc tới đặc biệt này mang tên nhà vật lý nào?",
+   "answer": "Brewster",
+   "acceptedAnswers": [
+    "David Brewster",
+    "Góc Brewster"
+   ],
+   "explanation": "Góc Brewster (hay góc phân cực) thỏa mãn điều kiện tan(i_p) = n2/n1, khi đó tia phản xạ vuông góc với tia khúc xạ và bị phân cực hoàn toàn phẳng.",
+   "trivia": "Định luật Brewster được đặt theo tên của nhà vật lý người Scotland David Brewster, người phát hiện ra nó vào năm 1815.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "12mq12zoipm3k",
+   "category": "dia",
+   "topic": "dia-tinh-thanh",
+   "grade": 12,
+   "level": 4,
+   "content": "Tỉnh duy nhất nào ở vùng Đồng bằng sông Hồng hoàn toàn không có địa hình đồi núi và không có đường bờ biển?",
+   "answer": "Hưng Yên",
+   "acceptedAnswers": [],
+   "explanation": "Hưng Yên là tỉnh duy nhất tại Đồng bằng sông Hồng có 100% diện tích là đồng bằng, không có núi đồi và cũng không giáp biển.",
+   "trivia": "Phố Hiến thuộc tỉnh Hưng Yên từng là thương cảng phồn vinh bậc nhất Đàng Ngoài vào thế kỷ XVII.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1h4w2mr1obsytc",
+   "category": "toan",
+   "topic": "toan-dai-so",
+   "grade": 0,
+   "level": 5,
+   "content": "Giá trị nhỏ nhất của biểu thức P(x) = (x - 1)(x - 2)(x - 3)(x - 4) + 1 trên tập số thực bằng bao nhiêu?",
+   "answer": "0",
+   "acceptedAnswers": [],
+   "explanation": "Ta ghép [(x - 1)(x - 4)][(x - 2)(x - 3)] + 1 = (x^2 - 5x + 4)(x^2 - 5x + 6) + 1. Đặt t = x^2 - 5x + 5, biểu thức trở thành (t - 1)(t + 1) + 1 = t^2 >= 0. Giá trị nhỏ nhất là 0 khi t = 0 (phương trình có 2 nghiệm thực).",
+   "trivia": "Dạng bài ghép tích bậc 4 đối xứng này là kỹ thuật phân tích nhân tử cổ điển thường gặp trong các kỳ thi học sinh giỏi Toán.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1vhmeuh18mfp1l",
+   "category": "hoa",
+   "topic": "hoa-vo-co",
+   "grade": 10,
+   "level": 5,
+   "content": "Hợp chất vô cơ có công thức NaN3, bị phân hủy nổ rất nhanh tạo khí nitơ để làm phồng túi khí ô tô khi xảy ra va chạm, có tên gọi là gì?",
+   "answer": "Natri azua",
+   "acceptedAnswers": [
+    "Sodium azide",
+    "Natri azide"
+   ],
+   "explanation": "Natri azua (NaN3) phân hủy ở nhiệt độ cao theo phản ứng 2NaN3 -> 2Na + 3N2, tạo ra lượng lớn khí N2 trong mili-giây để bơm căng túi khí.",
+   "trivia": "Natri kim loại sinh ra từ phản ứng này rất nguy hiểm, do đó người ta thường trộn thêm KNO3 và SiO2 để chuyển hóa Na thành thủy tinh silicat vô hại.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "13fj5sk1riet45",
+   "category": "tin",
+   "topic": "tin-cong-cu",
+   "grade": 0,
+   "level": 4,
+   "content": "Trong phần mềm Microsoft Word, tổ hợp phím tắt nào được sử dụng để chuyển đổi nhanh giữa các kiểu viết hoa, viết thường của đoạn văn bản được chọn?",
+   "answer": "Shift + F3",
+   "acceptedAnswers": [
+    "Shift F3"
+   ],
+   "explanation": "Nhấn Shift + F3 sẽ luân chuyển văn bản được bôi đen qua ba trạng thái: toàn bộ chữ thường, Viết Hoa Chữ Đầu Mỗi Từ, và TOÀN BỘ CHỮ HOA.",
+   "trivia": "Phím tắt Shift + F3 cũng hoạt động tương tự trong một số phiên bản của Microsoft PowerPoint.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1140d281bnqxr",
+   "category": "ly",
+   "topic": "ly-nhiet",
+   "grade": 11,
+   "level": 3,
+   "content": "Trong sự nở vì nhiệt của vật rắn đồng chất và đẳng hướng, hệ số nở khối xấp xỉ gấp bao nhiêu lần hệ số nở dài?",
+   "answer": "3",
+   "acceptedAnswers": [
+    "3 lần",
+    "ba",
+    "ba lần"
+   ],
+   "explanation": "Với vật rắn đồng chất và đẳng hướng, hệ số nở khối beta xấp xỉ bằng 3 lần hệ số nở dài alpha (β ≈ 3α).",
+   "trivia": "Công thức này xuất phát từ phép khai triển gần đúng (1 + αΔt)^3 ≈ 1 + 3αΔt khi α rất nhỏ.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "14wajpxfeexgi",
+   "category": "dia",
+   "topic": "dia-trai-dat",
+   "grade": 10,
+   "level": 4,
+   "content": "Ranh giới ngăn cách giữa lớp vỏ Trái Đất và lớp manti trên được gọi là mặt gián đoạn gì?",
+   "answer": "Moho",
+   "acceptedAnswers": [
+    "Mohorovicic",
+    "Mặt gián đoạn Moho",
+    "Mặt Moho"
+   ],
+   "explanation": "Mặt gián đoạn Mohorovičić (thường gọi tắt là Moho) là ranh giới phân tách vỏ Trái Đất với manti, nơi vận tốc sóng địa chấn tăng đột ngột.",
+   "trivia": "Mặt gián đoạn này được nhà địa chấn học người Croatia Andrija Mohorovičić phát hiện vào năm 1909.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1n0pj42latb9g",
+   "category": "su",
+   "topic": "su-nhan-vat",
+   "grade": 0,
+   "level": 4,
+   "content": "Di tích thành Bản Phủ tại tỉnh Điện Biên gắn liền với căn cứ và phong trào khởi nghĩa nông dân của thủ lĩnh nào ở thế kỷ 18?",
+   "answer": "Hoàng Công Chất",
+   "acceptedAnswers": [
+    "Chất Triệu"
+   ],
+   "explanation": "Hoàng Công Chất lãnh đạo nghĩa quân đánh đuổi giặc Phặc, bảo vệ đồng bào vùng Mường Thanh và cho xây dựng thành Bản Phủ làm căn cứ địa từ năm 1758 đến 1762.",
+   "trivia": "Hằng năm, Lễ hội đền Hoàng Công Chất tại thành Bản Phủ được tổ chức vào ngày 8 đến 10 tháng 3 âm lịch.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "7oqj5n1ofb7pn",
+   "category": "anh",
+   "topic": "anh-ngu-phap",
+   "grade": 0,
+   "level": 4,
+   "content": "Fill in the blank with the correct preposition to complete the idiom meaning 'to object to or be offended by something': 'take exception ___ something'.",
+   "answer": "to",
+   "acceptedAnswers": [
+    "TO"
+   ],
+   "explanation": "Cụm thành ngữ cố định 'take exception to something' có nghĩa là phản đối, chống lại hoặc cảm thấy bị xúc phạm bởi điều gì.",
+   "trivia": "Cụm từ này bắt nguồn từ thuật ngữ pháp lý La-tinh cổ dùng để chỉ việc chính thức đưa ra kháng nghị trước tòa án.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1r1yhifyv0rmd",
+   "category": "sinh",
+   "topic": "sinh-tu-nhien",
+   "grade": 0,
+   "level": 5,
+   "content": "Loài thực vật đặc hữu Welwitschia mirabilis sinh sống tại sa mạc Namib chỉ phát triển duy nhất bao nhiêu chiếc lá trong suốt vòng đời có thể kéo dài hàng nghìn năm?",
+   "answer": "2",
+   "acceptedAnswers": [
+    "Hai",
+    "2 lá",
+    "hai lá"
+   ],
+   "explanation": "Welwitschia mirabilis chỉ mọc duy nhất một cặp gồm 2 lá từ mầm ban đầu; hai chiếc lá này tiếp tục dài ra suốt đời và bị gió xé thành nhiều dải.",
+   "trivia": "Cây này được coi là một 'hóa thạch sống', có khả năng tồn tại nhờ hấp thụ sương mù sa mạc qua các lỗ khí khổng trên lá.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "lokyjh1hyysjq",
+   "category": "nghe-thuat",
+   "topic": "nt-am-nhac-the-gioi",
+   "grade": 0,
+   "level": 5,
+   "content": "Nhà soạn nhạc kiêm nghệ sĩ vĩ cầm bậc thầy người Ý nào là tác giả của tập tác phẩm '24 Caprices cho vĩ cầm solo' trứ danh?",
+   "answer": "Niccolò Paganini",
+   "acceptedAnswers": [
+    "Paganini",
+    "Niccolo Paganini"
+   ],
+   "explanation": "Niccolò Paganini là nghệ sĩ vĩ cầm vĩ đại người Ý, sáng tác '24 Caprices for Solo Violin' (Op. 1) đòi hỏi kỹ thuật biểu diễn vô cùng phức tạp.",
+   "trivia": "Tác phẩm Caprice số 24 của Paganini đã truyền cảm hứng biến tấu cho rất nhiều nhạc sĩ lớn như Liszt, Brahms và Rachmaninoff.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "7lema01f5xmfd",
+   "category": "hoa",
+   "topic": "hoa-ung-dung",
+   "grade": 0,
+   "level": 4,
+   "content": "Chỉ số cetan là đại lượng đặc trưng dùng để đánh giá khả năng tự bốc cháy của loại nhiên liệu lỏng nào?",
+   "answer": "Dầu diesel",
+   "acceptedAnswers": [
+    "Diesel",
+    "Dầu DO",
+    "Nhiên liệu diesel"
+   ],
+   "explanation": "Chỉ số cetan (cetane number) đo lường chất lượng cháy và độ trễ tự bốc cháy của dầu diesel trong động cơ nén nổ.",
+   "trivia": "Trái với động cơ xăng cần chỉ số octan cao để chống kích nổ sớm, động cơ diesel lại cần chỉ số cetan đủ cao để tự bắt cháy nhanh dưới áp suất lớn.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "ywsywq18t9u4r",
+   "category": "the-thao",
+   "topic": "tt-bong-da",
+   "grade": 0,
+   "level": 3,
+   "content": "Thủ môn duy nhất trong lịch sử bóng đá thế giới từng giành được danh hiệu Quả bóng vàng châu Âu (Ballon d'Or) là ai?",
+   "answer": "Lev Yashin",
+   "acceptedAnswers": [
+    "Yashin"
+   ],
+   "explanation": "Huyền thoại người Liên Xô Lev Yashin giành Quả bóng vàng vào năm 1963 và là thủ môn duy nhất đạt được thành tích này tính đến nay.",
+   "trivia": "Ông còn có biệt danh nổi tiếng là 'Nhện đen' (Black Spider) nhờ trang phục thi đấu toàn màu đen và phản xạ phi thường.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "ea93ycldoyq0",
+   "category": "sinh",
+   "topic": "sinh-tu-nhien",
+   "grade": 10,
+   "level": 4,
+   "content": "Ở các loài cây rừng ngập mặn như bần hay mắm, hệ rễ có đặc điểm mọc ngược nhô khỏi mặt bùn nước để lấy dưỡng khí được gọi là rễ gì?",
+   "answer": "Rễ thở",
+   "acceptedAnswers": [
+    "Rễ hô hấp",
+    "Pneumatophore"
+   ],
+   "explanation": "Trong điều kiện ngập nước mặn bùn lầy thiếu oxy, cây phát triển rễ thở (rễ hô hấp) vươn lên khỏi mặt nước để trao đổi khí trực tiếp với không khí.",
+   "trivia": "Hệ rễ thở này chứa hệ thống các mô xốp giàu khí khổng giúp đưa oxy xuống các bộ phận rễ chìm sâu trong bùn yếm khí.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1fj4tnogipv0i",
+   "category": "su",
+   "topic": "su-hien-dai-vn",
+   "grade": 0,
+   "level": 4,
+   "content": "Cứ điểm mở màn bị Quân đội nhân dân Việt Nam tiêu diệt vào tháng 9 năm 1950, mở đầu cho thắng lợi của Chiến dịch Biên giới thu - đông là cứ điểm nào?",
+   "answer": "Đông Khê",
+   "acceptedAnswers": [
+    "Cứ điểm Đông Khê"
+   ],
+   "explanation": "Trận Đông Khê diễn ra từ ngày 16 đến 18/9/1950, là trận then chốt mở màn và cô lập cứ điểm Thất Khê cùng cụm cứ điểm Cao Bằng.",
+   "trivia": "Chiến thắng Đông Khê đã làm rung chuyển toàn bộ hệ thống phòng ngự của thực dân Pháp trên Đường số 4.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "18qs0wvdhwqok",
+   "category": "anh",
+   "topic": "anh-van-hoa",
+   "grade": 10,
+   "level": 5,
+   "content": "Which river flows through Washington, D.C., separating the US capital from the state of Virginia?",
+   "answer": "Potomac River",
+   "acceptedAnswers": [
+    "Potomac",
+    "The Potomac River",
+    "The Potomac"
+   ],
+   "explanation": "Sông Potomac chảy qua thủ đô Washington, D.C. và tạo thành ranh giới tự nhiên giữa đặc khu này với bang Virginia.",
+   "trivia": "Sông Potomac dài khoảng 652 km và đổ ra vịnh Chesapeake.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "d1jb1dxjnp8i",
+   "category": "gdcd",
+   "topic": "gdcd-xa-hoi",
+   "grade": 12,
+   "level": 3,
+   "content": "Theo Luật Trẻ em Việt Nam năm 2016, trẻ em là công dân dưới bao nhiêu tuổi?",
+   "answer": "16",
+   "acceptedAnswers": [
+    "16 tuổi",
+    "Mười sáu",
+    "Mười sáu tuổi"
+   ],
+   "explanation": "Điều 1 Luật Trẻ em 2016 quy định: 'Trẻ em là người dưới 16 tuổi'.",
+   "trivia": "Khác với Công ước Liên Hợp Quốc về Quyền trẻ em quy định mốc dưới 18 tuổi, luật pháp Việt Nam quy định trẻ em là người dưới 16 tuổi.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "wevds01r5rkpt",
+   "category": "chung",
+   "topic": "chung-viet-nam",
+   "grade": 0,
+   "level": 4,
+   "content": "Di sản tư liệu thế giới đầu tiên của Việt Nam được UNESCO ghi danh vào danh mục Ký ức Thế giới vào năm 2009 là di sản nào?",
+   "answer": "Mộc bản triều Nguyễn",
+   "acceptedAnswers": [
+    "Mộc bản Triều Nguyễn",
+    "Mộc bản triều Nguyễn"
+   ],
+   "explanation": "Khối tài liệu Mộc bản triều Nguyễn gồm 34.618 tấm được UNESCO công nhận là Di sản tư liệu thế giới vào ngày 31/7/2009.",
+   "trivia": "Phần lớn khối Mộc bản triều Nguyễn hiện đang được bảo quản tại Trung tâm Lưu trữ quốc gia IV ở thành phố Đà Lạt, tỉnh Lâm Đồng.",
+   "createdAt": 1797138790410,
+   "status": "new"
+  },
+  {
+   "fp": "1pekf0l18ipb1i",
+   "category": "tin",
+   "topic": "tin-mang",
+   "grade": 12,
+   "level": 5,
+   "content": "Cổng mạng (port number) mặc định được sử dụng cho giao thức truyền tải siêu văn bản an toàn HTTPS là cổng số bao nhiêu?",
+   "answer": "443",
+   "acceptedAnswers": [
+    "Cổng 443",
+    "Port 443"
+   ],
+   "explanation": "Giao thức HTTP thông thường sử dụng cổng mặc định 80, trong khi giao thức HTTPS (có mã hóa TLS/SSL) sử dụng cổng mặc định 443.",
+   "trivia": "Tổ chức IANA (Cơ quan Quản lý Số hiệu Không gian mạng Quốc tế) là cơ quan chịu trách nhiệm phân bổ các số hiệu cổng chuẩn này.",
+   "createdAt": 1797138790410,
+   "status": "new"
   }
  ]
 }
