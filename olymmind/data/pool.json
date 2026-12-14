@@ -1255,6 +1255,214 @@
    "trivia": "Tổ chức IANA (Cơ quan Quản lý Số hiệu Không gian mạng Quốc tế) là cơ quan chịu trách nhiệm phân bổ các số hiệu cổng chuẩn này.",
    "createdAt": 1797138790410,
    "status": "new"
+  },
+  {
+   "fp": "1huvwiz1y6eua9",
+   "category": "anh",
+   "topic": "anh-ngu-phap",
+   "grade": 0,
+   "level": 3,
+   "content": "Which preposition correctly fills in the blank in the idiom 'on the spur of the ___', meaning suddenly without any prior planning?",
+   "answer": "moment",
+   "acceptedAnswers": [
+    "the moment"
+   ],
+   "explanation": "Thành ngữ 'on the spur of the moment' có nghĩa là đưa ra quyết định tức thời, bộc phát mà không lên kế hoạch trước.",
+   "trivia": "Cụm từ này bắt nguồn từ hình ảnh chiếc đinh thúc ngựa (spur) khiến con ngựa lao đi ngay lập tức.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "qvn006w7m7ru",
+   "category": "su",
+   "topic": "su-le-nguyen",
+   "grade": 11,
+   "level": 4,
+   "content": "Sau cuộc cải cách hành chính năm 1471 dưới thời vua Lê Thánh Tông, lãnh thổ Đại Việt được chia thành bao nhiêu đạo thừa tuyên?",
+   "answer": "13",
+   "acceptedAnswers": [
+    "13 đạo",
+    "13 thừa tuyên"
+   ],
+   "explanation": "Năm 1466, vua Lê Thánh Tông chia cả nước thành 12 đạo thừa tuyên; đến năm 1471, sau khi sáp nhập vùng đất mới phía Nam, thừa tuyên Quảng Nam được thành lập, nâng tổng số lên 13.",
+   "trivia": "Bộ máy hành chính ở mỗi đạo thừa tuyên thời Lê sơ chịu sự quản lý chung của cơ quan 'Tam ty' gồm: Đô ty, Thừa ty và Hiến ty.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "vwmmok8t1gj0",
+   "category": "ly",
+   "topic": "ly-dien",
+   "grade": 10,
+   "level": 4,
+   "content": "Một hạt điện tích bay vào một từ trường đều theo phương song song với các đường sức từ thì lực Lo-ren-xơ tác dụng lên hạt có độ lớn bằng bao nhiêu?",
+   "answer": "0",
+   "acceptedAnswers": [
+    "0 N",
+    "bằng 0",
+    "không"
+   ],
+   "explanation": "Độ lớn lực Lo-ren-xơ tính theo công thức f = |q|vB.sin(alpha). Khi hạt chuyển động song song với đường sức từ thì góc alpha bằng 0 hoặc 180 độ, suy ra sin(alpha) = 0 và f = 0.",
+   "trivia": "Nếu hạt bay vuông góc với đường sức từ, lực Lo-ren-xơ đóng vai trò là lực hướng tâm làm hạt chuyển động tròn đều.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "3tcxjx1u3buod",
+   "category": "hoa",
+   "topic": "hoa-nguyen-to",
+   "grade": 12,
+   "level": 5,
+   "content": "Nguyên tố có số hiệu nguyên tử 100 trong bảng tuần hoàn được đặt tên để vinh danh nhà vật lý học người Mỹ gốc Ý nào?",
+   "answer": "Enrico Fermi",
+   "acceptedAnswers": [
+    "Fermi",
+    "En-ri-cô Phéc-mi"
+   ],
+   "explanation": "Nguyên tố thứ 100 có tên là Fermium (kí hiệu Fm), được phát hiện năm 1952 và đặt theo tên của nhà vật lý Enrico Fermi - người chế tạo lò phản ứng hạt nhân nhân tạo đầu tiên.",
+   "trivia": "Fermi từng đoạt giải Nobel Vật lý năm 1938 nhờ công trình về phóng xạ nhân tạo từ nơtron.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "1cp3koja6awzu",
+   "category": "the-thao",
+   "topic": "tt-bong-da",
+   "grade": 0,
+   "level": 5,
+   "content": "Tại kỳ FIFA World Cup 2002, cầu thủ Hakan Sukur của đội tuyển bóng đá Thổ Nhĩ Kỳ đã ghi bàn thắng nhanh nhất lịch sử giải đấu sau khoảng bao nhiêu giây?",
+   "answer": "11",
+   "acceptedAnswers": [
+    "10,8",
+    "10.8",
+    "10,89",
+    "10.89",
+    "khoảng 11 giây"
+   ],
+   "explanation": "Trong trận tranh hạng Ba giữa Hàn Quốc và Thổ Nhĩ Kỳ tại World Cup 2002, Hakan Sukur đã mở tỉ số chỉ sau 10,8 giây (thường làm tròn là 11 giây) sau tiếng còi khai cuộc.",
+   "trivia": "Kỷ lục này vượt qua kỷ lục trước đó của tiền đạo Vaclav Masek (Tiệp Khắc) lập năm 1962 với thời gian 16 giây.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "gj5xhb1syh3vt",
+   "category": "sinh",
+   "topic": "sinh-ky-luc",
+   "grade": 0,
+   "level": 4,
+   "content": "Loài chim săn mồi nào giữ kỷ lục là loài động vật có tốc độ bổ nhào nhanh nhất thế giới, đạt vận tốc hơn 320 km/h?",
+   "answer": "Chim cắt lớn",
+   "acceptedAnswers": [
+    "Cắt lớn",
+    "Chim cắt",
+    "Peregrine falcon",
+    "Cắt Peregrine"
+   ],
+   "explanation": "Chim cắt lớn (Falco peregrinus) khi thực hiện cú bổ nhào săn mồi từ trên cao có thể đạt vận tốc tối đa vượt quá 320 km/h (thậm chí ghi nhận tới 389 km/h).",
+   "trivia": "Chim cắt lớn có một gờ xương đặc biệt bên trong lỗ mũi giúp điều hòa luồng khí áp suất cao khi lao đi ở tốc độ cực đại.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "4i0oe6fphte5",
+   "category": "chung",
+   "topic": "chung-tri-tue",
+   "grade": 0,
+   "level": 3,
+   "content": "Loại ngụy biện logic xảy ra khi một người bóp méo, xuyên tạc hoặc cường điệu hóa luận điểm của đối phương để dễ dàng phản bác được gọi là ngụy biện gì?",
+   "answer": "Ngụy biện người rơm",
+   "acceptedAnswers": [
+    "Người rơm",
+    "Straw man",
+    "Straw man fallacy"
+   ],
+   "explanation": "Ngụy biện người rơm (straw man) là việc thay thế lập luận thật của đối thủ bằng một phiên bản yếu hơn, méo mó hơn để tấn công và tuyên bố chiến thắng.",
+   "trivia": "Tên gọi 'người rơm' bắt nguồn từ hình ảnh bù nhìn rơm trong tập luyện chiến đấu, vốn dễ bị đánh đổ hơn một người thật.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "csyvdamg415p",
+   "category": "toan",
+   "topic": "toan-to-hop-xs",
+   "grade": 12,
+   "level": 4,
+   "content": "Trong một giải bóng đá có 8 đội tham gia thi đấu vòng tròn một lượt (mỗi đội gặp nhau đúng một lần), ban tổ chức cần sắp xếp tất cả bao nhiêu trận đấu?",
+   "answer": "28",
+   "acceptedAnswers": [
+    "28 trận"
+   ],
+   "explanation": "Số trận đấu bằng số tổ hợp chập 2 của 8 đội: C(8, 2) = (8 × 7) / 2 = 28 trận.",
+   "trivia": "Nếu thi đấu theo thể thức vòng tròn hai lượt (lượt đi và lượt về), tổng số trận đấu sẽ gấp đôi, tức là 56 trận.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "k9obzmkzzfto",
+   "category": "nghe-thuat",
+   "topic": "nt-am-nhac-vn",
+   "grade": 10,
+   "level": 4,
+   "content": "Trong nghệ thuật Ca trù, nhạc cụ gõ duy nhất do đào nương vừa hát vừa trực tiếp sử dụng để giữ nhịp được gọi là gì?",
+   "answer": "Phách",
+   "acceptedAnswers": [
+    "Bàn phách",
+    "Tiền phách"
+   ],
+   "explanation": "Bộ phách gồm bàn phách bằng tre hoặc gỗ và hai dùi gõ; đào nương tay cầm hai dùi gõ lên bàn phách để tạo tiết tấu đệm cho giọng hát.",
+   "trivia": "Nghệ thuật Ca trù của Việt Nam đã được UNESCO ghi danh là Di sản văn hóa phi vật thể cần bảo vệ khẩn cấp vào năm 2009.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "3hxztf14ul4oj",
+   "category": "tin",
+   "topic": "tin-may-tinh",
+   "grade": 0,
+   "level": 5,
+   "content": "Kiến trúc tập lệnh nguồn mở (open-source ISA) ra đời năm 2010 tại Đại học California, Berkeley, hiện là đối thủ cạnh tranh tiềm năng của x86 và ARM, có tên là gì?",
+   "answer": "RISC-V",
+   "acceptedAnswers": [
+    "RISC V"
+   ],
+   "explanation": "RISC-V là kiến trúc tập lệnh mở dựa trên nguyên lý máy tính giảm tập lệnh (RISC), cho phép mọi người tự do thiết kế bộ xử lý mà không phải trả phí bản quyền.",
+   "trivia": "Chữ 'V' trong RISC-V là chữ số La Mã chỉ thế hệ thứ 5 của các thiết kế RISC do các nhà nghiên cứu UC Berkeley phát triển.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "12wumfu1024f3f",
+   "category": "dia",
+   "topic": "dia-tu-nhien-tg",
+   "grade": 0,
+   "level": 5,
+   "content": "Điểm sâu nhất được ghi nhận của lớp vỏ Trái Đất nằm ở phần đáy phía nam của rãnh Mariana có tên là gì?",
+   "answer": "Vực thẳm Challenger",
+   "acceptedAnswers": [
+    "Challenger Deep",
+    "Hố sâu Challenger"
+   ],
+   "explanation": "Vực thẳm Challenger (Challenger Deep) có độ sâu gần 11.000 mét dưới mực nước biển, được đặt theo tên tàu nghiên cứu hải dương học HMS Challenger của Hải quân Hoàng gia Anh.",
+   "trivia": "Đạo diễn James Cameron là người đầu tiên thực hiện chuyến lặn đơn độc xuống đáy vực thẳm Challenger vào năm 2012 trên tàu Deepsea Challenger.",
+   "createdAt": 1797222204543,
+   "status": "new"
+  },
+  {
+   "fp": "1i633jc1h2le72",
+   "category": "ly",
+   "topic": "ly-song-dao-dong",
+   "grade": 0,
+   "level": 4,
+   "content": "Tỉ số không thứ nguyên giữa vận tốc chuyển động của một vật thể và tốc độ truyền âm trong môi trường tương ứng được gọi là số gì?",
+   "answer": "Số Mach",
+   "acceptedAnswers": [
+    "Mach",
+    "Mach number"
+   ],
+   "explanation": "Số Mach (M) biểu thị tốc độ tương đối so với âm thanh; khi M > 1, vật thể đạt tốc độ siêu thanh (supersonic).",
+   "trivia": "Chỉ số này được đặt theo tên của nhà vật lý và triết gia người Áo Ernst Mach, người có nhiều nghiên cứu nền tảng về sóng xung kích.",
+   "createdAt": 1797222204543,
+   "status": "new"
   }
  ]
 }
