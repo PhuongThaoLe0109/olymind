@@ -1463,6 +1463,126 @@
    "trivia": "Chỉ số này được đặt theo tên của nhà vật lý và triết gia người Áo Ernst Mach, người có nhiều nghiên cứu nền tảng về sóng xung kích.",
    "createdAt": 1797222204543,
    "status": "new"
+  },
+  {
+   "fp": "6zpa8f13al3t9",
+   "category": "toan",
+   "topic": "toan-hang-so",
+   "grade": 0,
+   "level": 3,
+   "content": "Ký hiệu tích của một dãy số trong toán học (∏) bắt nguồn từ chữ cái viết hoa nào trong bảng chữ cái Hy Lạp?",
+   "answer": "Pi",
+   "acceptedAnswers": [
+    "Chữ Pi",
+    "Ký tự Pi"
+   ],
+   "explanation": "Ký hiệu tích ∏ là chữ Pi viết hoa (chữ cái đầu của từ 'Product' trong tiếng Hy Lạp cổ).",
+   "trivia": "Tương tự, ký hiệu tổng ∑ bắt nguồn từ chữ Sigma viết hoa trong tiếng Hy Lạp (chữ cái đầu của 'Sum').",
+   "createdAt": 1797617183101,
+   "status": "new"
+  },
+  {
+   "fp": "ee4crk7sz0cj",
+   "category": "hoa",
+   "topic": "hoa-ung-dung",
+   "grade": 0,
+   "level": 4,
+   "content": "Trong đánh giá chất lượng nhiên liệu diesel, đại lượng nào biểu thị khả năng tự bắt cháy của dầu diesel, tương tự như chỉ số octan ở xăng?",
+   "answer": "Chỉ số cetan",
+   "acceptedAnswers": [
+    "Cetan",
+    "Cetane",
+    "Chỉ số cetane"
+   ],
+   "explanation": "Chỉ số cetan đo lường độ trễ đánh lửa của nhiên liệu diesel; chỉ số càng cao thì nhiên liệu càng dễ tự bốc cháy khi nén.",
+   "trivia": "Hợp chất chuẩn được dùng làm mốc 100 cho thang đo này là hexadecan (thường gọi là cetan).",
+   "createdAt": 1797617183101,
+   "status": "new"
+  },
+  {
+   "fp": "1w27b7s10rnsut",
+   "category": "dia",
+   "topic": "dia-tinh-thanh",
+   "grade": 10,
+   "level": 4,
+   "content": "Vườn quốc gia Bến En, nơi được mệnh danh là 'Hạ Long trên cạn' của xứ Thanh, nằm trên địa bàn tỉnh nào?",
+   "answer": "Thanh Hóa",
+   "acceptedAnswers": [
+    "Tỉnh Thanh Hóa"
+   ],
+   "explanation": "Vườn quốc gia Bến En thuộc địa phận hai huyện Như Thanh và Như Xuân của tỉnh Thanh Hóa.",
+   "trivia": "Bến En nổi tiếng với hồ Sông Mực rộng hơn 3.000 ha cùng 21 hòn đảo nổi lớn nhỏ.",
+   "createdAt": 1797617183101,
+   "status": "new"
+  },
+  {
+   "fp": "1u46qk0n6ahpp",
+   "category": "ly",
+   "topic": "ly-hat-nhan",
+   "grade": 0,
+   "level": 4,
+   "content": "Hạt sơ cấp nào mang điện tích âm, thuộc họ lepton và có khối lượng nghỉ gấp khoảng 207 lần khối lượng của electron?",
+   "answer": "Muon",
+   "acceptedAnswers": [
+    "Hạt muon",
+    "Muyon"
+   ],
+   "explanation": "Muon là một hạt lepton thế hệ thứ hai có điện tích -1e và khối lượng xấp xỉ 105,7 MeV/c², gấp khoảng 207 lần electron.",
+   "trivia": "Muon được Carl D. Anderson và Seth Neddermeyer phát hiện vào năm 1936 khi nghiên cứu bức xạ vũ trụ.",
+   "createdAt": 1797617183101,
+   "status": "new"
+  },
+  {
+   "fp": "1ems2j21j9egpa",
+   "category": "the-thao",
+   "topic": "tt-mon-khac",
+   "grade": 0,
+   "level": 5,
+   "content": "Trong môn quần vợt, kỳ tích giành trọn 4 danh hiệu Grand Slam cùng huy chương vàng Thế vận hội trong cùng một năm dương lịch được gọi là gì?",
+   "answer": "Golden Slam",
+   "acceptedAnswers": [
+    "Golden Grand Slam"
+   ],
+   "explanation": "Golden Slam chỉ thành tích vô địch cả Australian Open, Roland Garros, Wimbledon, US Open và giành HCV Olympic trong cùng một năm.",
+   "trivia": "Cho đến nay, Steffi Graf là tay vợt duy nhất trong lịch sử đạt được Golden Slam trong một năm dương lịch (năm 1988).",
+   "createdAt": 1797617183101,
+   "status": "new"
+  },
+  {
+   "fp": "1d1j55ci7nef5",
+   "category": "sinh",
+   "topic": "sinh-te-bao",
+   "grade": 10,
+   "level": 5,
+   "content": "Bào quan dạng túi chứa nhiều enzyme thủy phân hoạt động tối ưu ở môi trường pH axit (khoảng 4,5–5,0) được gọi là gì?",
+   "answer": "Lysosome",
+   "acceptedAnswers": [
+    "Tiêu thể",
+    "Lysozom"
+   ],
+   "explanation": "Lysosome (tiêu thể) là bào quan chứa các enzyme thủy phân axit giúp phân giải các đại phân tử, bào quan già cỗi và vi khuẩn.",
+   "trivia": "Lysosome được nhà tế bào học người Bỉ Christian de Duve phát hiện vào năm 1955, mang lại cho ông giải Nobel năm 1974.",
+   "createdAt": 1797617183101,
+   "status": "new"
+  },
+  {
+   "fp": "h9bhxk138cn2r",
+   "category": "hoa",
+   "topic": "hoa-vo-co",
+   "grade": 12,
+   "level": 4,
+   "content": "Khi nung nóng quặng pirit sắt (FeS2) trong lượng dư oxy, chất khí sinh ra có mùi hắc đặc trưng là gì?",
+   "answer": "SO2",
+   "acceptedAnswers": [
+    "Lưu huỳnh đioxit",
+    "Khí sunfurơ",
+    "Sulfur dioxide",
+    "Lưu huỳnh dioxit"
+   ],
+   "explanation": "Phản ứng nung quặng pirit sắt: 4FeS2 + 11O2 -> 2Fe2O3 + 8SO2, sinh ra khí SO2 có mùi hắc.",
+   "trivia": "Đây là phản ứng quan trọng trong giai đoạn đầu của quy trình tiếp xúc sản xuất axit sunfuric trong công nghiệp.",
+   "createdAt": 1797617183101,
+   "status": "new"
   }
  ]
 }
